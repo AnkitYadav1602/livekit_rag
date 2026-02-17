@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "voice-rag-agent"
+version = "1.0.0"
+description = "LiveKit voice agent with RAG"
+requires-python = ">=3.10"
+
+dependencies = [
+    "livekit-agents[silero,turn-detector]~=1.3",
+    "livekit-plugins-noise-cancellation~=0.2",
+    "livekit-plugins-deepgram~=1.3",
+    "livekit-plugins-openai~=1.3",
+    "livekit-plugins-elevenlabs~=1.3",
+    "python-dotenv",
+    "httpx",
+]
+
+[tool.setuptools]
+py-modules = ["agent", "rag_client"]

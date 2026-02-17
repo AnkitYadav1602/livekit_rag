@@ -1,0 +1,38 @@
+# Env and secrets
+.env
+.env.local
+*.env.local
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Node
+node_modules/
+
+# Data and uploads
+backend/data/
+agent/chroma_db/
+
+# Scratch / untitled
+**/Untitled
+**/Untitled*
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
